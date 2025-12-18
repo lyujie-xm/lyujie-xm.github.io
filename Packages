@@ -599,21 +599,6 @@ Description: Herhangi bir Uygulamada Konumunuzu değiştirin.
 Author: CUNSTUCK
 Name: RouteFakerX
 
-Package: qingyue.tencent.live4iphone
-Version: 1.0
-Architecture: iphoneos-arm64
-Maintainer: 轻悦
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: ./debs/rootless/归档/com.qingyue.live4iphone_1.0_iphoneos-arm64.deb
-Size: 7078
-MD5sum: 8d7b0b8bc943ad97d024a76b69218b75
-SHA1: a8d19b0dc43067949f15d05a36af4cd21c2e0ba9
-SHA256: 9fa31091ce27e1c32e7c9e8ae6953b8c44f5940a6ba8e9b407a1f5f499c1cb95
-Section: 广告
-Description: 屏蔽更新
-Author: 轻悦
-Name: 腾讯视频屏蔽更新
-
 Package: qingyue.videostarcrack
 Version: 1.1-1
 Architecture: iphoneos-arm
