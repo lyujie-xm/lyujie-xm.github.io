@@ -404,6 +404,70 @@ Author: @akusio_RR
 Depiction: https://akusio.github.io/descriptions/milkyway4/index.html
 Name: MilkyWay4-rootless
 
+Package: jp.uzra.aerial
+Version: 2.1.8
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2268
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial_2.1.8_iphoneos-arm64.deb
+Size: 1373640
+MD5sum: 7ee725ad012c1bfca1a256e43dc0906a
+SHA1: 3e22e2ea3d4d03409c916c065b2f1370044031df
+SHA256: 054390ebe485d093aa652526e002230de21ae2d11981f4a24d861339ba68daf9
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 2.2
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2304
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial_2.2_iphoneos-arm64.deb
+Size: 1379604
+MD5sum: e7f7d90104684a6b5a08c67fb9b0b9fe
+SHA1: 29bb6a643775898c162fb985401a651883aabaf4
+SHA256: 5840892a5afe6b86cb579ab1c64f0eb832224dd9a55ea2dc4aa8f124f5e7f515
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.planetes
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2064
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/rootless/归档/Planetes_1.0.1_iphoneos-arm64.deb
+Size: 1335792
+MD5sum: 04d100174840515d5b1f55383c3044d0
+SHA1: b5784b0362a2339cac512404671ee9626f3f72a3
+SHA256: b04150481dd35d865c4c41bfda99ee0cc33ca5e85457de45b6212ef08fe9980c
+Section: Tweaks
+Description: Edge panel, ported to iOS
+Author: uz.ra
+Name: Planetes
+
+Package: jp.uzra.planetes
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2104
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/rootless/归档/Planetes_1.2_iphoneos-arm64.deb
+Size: 1344788
+MD5sum: d293319b8068766d7b4b60a84ae1bbfa
+SHA1: edc4eae3a3b53a781c54dccb4eb55523ed5adbc4
+SHA256: 3cbe690f6017e95b01b889a182a77b413909e3fa33bd7380728caf1ffb950b83
+Section: Tweaks
+Description: Edge panel, ported to iOS
+Author: uz.ra
+Name: Planetes
+
 Package: netskao.documentscrack
 Version: 1.1-2
 Architecture: iphoneos-arm
