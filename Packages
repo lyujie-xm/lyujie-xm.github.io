@@ -405,16 +405,128 @@ Depiction: https://akusio.github.io/descriptions/milkyway4/index.html
 Name: MilkyWay4-rootless
 
 Package: jp.uzra.aerial
+Version: 1.0
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 672
+Depends: mobilesubstrate
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_1.0_iphoneos-arm64.deb
+Size: 112652
+MD5sum: 09fd4847007a82c87a5b4ff61e540765
+SHA1: 67f42063a8d871589e5726bb6b4a3484c72be4fa
+SHA256: 13ea51e7fe5068d93f30d8775be01c92e04cc6485fd6a29142dd3b53f434914b
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 692
+Depends: mobilesubstrate
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_1.1_iphoneos-arm64.deb
+Size: 107284
+MD5sum: 3b63549178cc9701d0f996bdad678be7
+SHA1: ce68fa750b0ba4d20c99bda6ee57b5ec1cd2c1db
+SHA256: cb5da90f427dc1d40e5270211f4bd004644179861f528be6314a578edf4a095c
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 692
+Depends: mobilesubstrate
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_1.2_iphoneos-arm64.deb
+Size: 119098
+MD5sum: a6bf2b79a4cfc1de2109f695860c6fa6
+SHA1: e204254d63063ea2a17a7ffe832db6088dce652d
+SHA256: 63e64f8c420be6879f9003d9b4d66cc1330f42e9af917d4a4f458d8f36844109
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 728
+Depends: mobilesubstrate
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_1.3_iphoneos-arm64.deb
+Size: 124478
+MD5sum: 4d5ee043becde827ed462d058269c8ee
+SHA1: 88dcb6f57c0b9f6b96bf007034b9df4b27339477
+SHA256: 71cca97c1fef8d5df510b5e9f95d3c031aa73d7f65b8dc14bb053f58f88a59b1
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 896
+Depends: mobilesubstrate
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.0_iphoneos-arm64.deb
+Size: 166968
+MD5sum: 014acb97e2dd863383b26fda0ffd35b3
+SHA1: 6d92fa9979dbaf88365f9ca7507f022ffcb6b9e7
+SHA256: 5abaa329b7dc85fca1d6d4d9cf982bbdcb844c169dcd05e3cc46d8801952c670
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 2.1.6
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2268
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.1.6_iphoneos-arm64.deb
+Size: 1388948
+MD5sum: 14f4d3b856a43a62eafc851d0f816f38
+SHA1: 44ce4c6d707018cf9884c1704b57eebdfc93f70d
+SHA256: ce8254a40edcb8368c5ea8ffcee2b9ed24add0ba3593687f924f09e77b442a19
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 2.1.7
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2268
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.1.7_iphoneos-arm64.deb
+Size: 1388488
+MD5sum: 5f183039f6c8792d1bfb5d0d64e8b585
+SHA1: d400b38a625b7d08f49f71ec2a2114db29d32823
+SHA256: 75c25bd94ad785c482597386bb8d16838f9f08600100a356c1450ab344b52a31
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
 Version: 2.1.8
 Architecture: iphoneos-arm64
 Maintainer: uz.ra
 Installed-Size: 2268
 Depends: mobilesubstrate, com.opa334.ccsupport
-Filename: ./debs/rootless/归档/Aerial_2.1.8_iphoneos-arm64.deb
-Size: 1373640
-MD5sum: 7ee725ad012c1bfca1a256e43dc0906a
-SHA1: 3e22e2ea3d4d03409c916c065b2f1370044031df
-SHA256: 054390ebe485d093aa652526e002230de21ae2d11981f4a24d861339ba68daf9
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.1.8_iphoneos-arm64.deb
+Size: 1389592
+MD5sum: d5da16a5208ad949a8e00c3434ba7323
+SHA1: e1d4f16d581c2b6fa53765875d6311dcbb3c328c
+SHA256: 737880a99fa5220d4b43d08274b28a4d12260e2208580da6e1df1a0810856fd4
 Section: Tweaks
 Description: Stage Manager, redesigned for iOS
 Author: uz.ra
@@ -426,11 +538,123 @@ Architecture: iphoneos-arm64
 Maintainer: uz.ra
 Installed-Size: 2304
 Depends: mobilesubstrate, com.opa334.ccsupport
-Filename: ./debs/rootless/归档/Aerial_2.2_iphoneos-arm64.deb
-Size: 1379604
-MD5sum: e7f7d90104684a6b5a08c67fb9b0b9fe
-SHA1: 29bb6a643775898c162fb985401a651883aabaf4
-SHA256: 5840892a5afe6b86cb579ab1c64f0eb832224dd9a55ea2dc4aa8f124f5e7f515
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.2_iphoneos-arm64.deb
+Size: 1398872
+MD5sum: b9db086bfa800236dd694effbfbaac0f
+SHA1: c2b304257eb1006b85c5bbc36192082d80ae4b90
+SHA256: 8cdd296497b713b70d62d251a890dcd7faa3c110db4f3fc1f49517406c84807f
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 2.2.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2300
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.2.1_iphoneos-arm64.deb
+Size: 1398898
+MD5sum: 223dfd6f302a940335d69025786b2f12
+SHA1: 62ba79c27a502440115183c6bf38148e6e66b770
+SHA256: 2fbc44872bea7328174c429a16af4d8e7bd985d2aa364faaa687c01565bd7239
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 2.2.3
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2336
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_2.2.3_iphoneos-arm64.deb
+Size: 1408376
+MD5sum: 2112d9f688193b797ed447bc051d7606
+SHA1: 0a27f0c5a6ff16ffdddfeca60ccd21d70bc6f7f4
+SHA256: 0c9dbca66fdd14fa794baf96941ae4af0da20890a87f5bfd6b4c315b42b3b5e8
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 3.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2464
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_3.1_iphoneos-arm64.deb
+Size: 1435764
+MD5sum: bdf5540cfa5dc9b995ce4bb885df1a5e
+SHA1: 76b0612faefa1defef5402e5877f8c999b6afd3a
+SHA256: 6a953252afce73b203f695df851caf01ac3f98d947dc3c4b04e28476f9366f69
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 3.4.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2528
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_3.4.1_iphoneos-arm64.deb
+Size: 1448436
+MD5sum: 9dfcb3ca46675cbee1790321cf233024
+SHA1: 2039ea55afb0370b5ce41ff15c88fd40e4aef2a8
+SHA256: 3534d6db715dc8e5c93ead88841693a94bb8ac83d75b46b8a368599eb43dc61c
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 3.5
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2592
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_3.5_iphoneos-arm64.deb
+Size: 1464952
+MD5sum: 27ab96b209b70cee145c14e1d4678623
+SHA1: 0f86399455a54e0379c4139189a197d103a9b59e
+SHA256: d9d701311904a265aca643a8f7296826b220223a983eb977032b92be2ee3ffbc
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 3.6
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2612
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_3.6_iphoneos-arm64.deb
+Size: 1470876
+MD5sum: 87d5c9d6f33ed641be6efa96e22c844d
+SHA1: e11b2726e5eabc873f301c1fb173c09fdf98722b
+SHA256: a36acdc8d9fd31949790e0572f38b927eca1347acd3903b5785e046b1c7e59fb
+Section: Tweaks
+Description: Stage Manager, redesigned for iOS
+Author: uz.ra
+Name: Aerial
+
+Package: jp.uzra.aerial
+Version: 3.6.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2628
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: ./debs/rootless/归档/Aerial/jp.uzra.aerial_3.6.1_iphoneos-arm64.deb
+Size: 1471768
+MD5sum: 487c51544621b370ff077bb35d6ecb51
+SHA1: aec720d652021864c32a1b0517871e3df72efe31
+SHA256: 6e6343686dae8662e67398c90f6576aed24199c33b68a9d526f779d8ee479acc
 Section: Tweaks
 Description: Stage Manager, redesigned for iOS
 Author: uz.ra
@@ -442,11 +666,27 @@ Architecture: iphoneos-arm64
 Maintainer: uz.ra
 Installed-Size: 2064
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/rootless/归档/Planetes_1.0.1_iphoneos-arm64.deb
-Size: 1335792
-MD5sum: 04d100174840515d5b1f55383c3044d0
-SHA1: b5784b0362a2339cac512404671ee9626f3f72a3
-SHA256: b04150481dd35d865c4c41bfda99ee0cc33ca5e85457de45b6212ef08fe9980c
+Filename: ./debs/rootless/归档/Planetes/jp.uzra.planetes_1.0.1_iphoneos-arm64.deb
+Size: 1349672
+MD5sum: 41bb5bcb8a4b6147b8cbf75e36c9fa71
+SHA1: 641a6730758e30910a66edc69cae5503d10c07b8
+SHA256: a7fb241cf26e83ea0b3a35092b412f190f81528b97e3c3c48d7e7cbe3313e576
+Section: Tweaks
+Description: Edge panel, ported to iOS
+Author: uz.ra
+Name: Planetes
+
+Package: jp.uzra.planetes
+Version: 1.1.1
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2068
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/rootless/归档/Planetes/jp.uzra.planetes_1.1.1_iphoneos-arm64.deb
+Size: 1353106
+MD5sum: a07729a41ff35ef9d08812dc5e82db59
+SHA1: f785c7498aa6ef8e014cc469643a9b210a9207f5
+SHA256: f0802b7d501289466118f02445919c3879bcf051091d60fd9f3ab741e8ce83b9
 Section: Tweaks
 Description: Edge panel, ported to iOS
 Author: uz.ra
@@ -458,15 +698,47 @@ Architecture: iphoneos-arm64
 Maintainer: uz.ra
 Installed-Size: 2104
 Depends: mobilesubstrate, preferenceloader
-Filename: ./debs/rootless/归档/Planetes_1.2_iphoneos-arm64.deb
-Size: 1344788
-MD5sum: d293319b8068766d7b4b60a84ae1bbfa
-SHA1: edc4eae3a3b53a781c54dccb4eb55523ed5adbc4
-SHA256: 3cbe690f6017e95b01b889a182a77b413909e3fa33bd7380728caf1ffb950b83
+Filename: ./debs/rootless/归档/Planetes/jp.uzra.planetes_1.2_iphoneos-arm64.deb
+Size: 1359694
+MD5sum: 69f9414e65e56a114b7730cfc7e3e21a
+SHA1: ba246d1310d275fa9f470da751c27652cd3cc987
+SHA256: c63fe47e6188489de59c69489e99f807616b7348f08763396274aaf5209b425b
 Section: Tweaks
 Description: Edge panel, ported to iOS
 Author: uz.ra
 Name: Planetes
+
+Package: jp.uzra.planetes
+Version: 1.2.2
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 2140
+Depends: mobilesubstrate, preferenceloader
+Filename: ./debs/rootless/归档/Planetes/jp.uzra.planetes_1.2.2_iphoneos-arm64.deb
+Size: 1366830
+MD5sum: e4ead71bcddbdbbbb47d1967e9f7acf3
+SHA1: a9dfb4c071899417ec3ca44ca6f5fb3fdc1188a1
+SHA256: 2a016e369a3516d324c4181e7c183796493ab1f11560ec3bf1da6e5c2ed95901
+Section: Tweaks
+Description: Edge panel, ported to iOS
+Author: uz.ra
+Name: Planetes
+
+Package: jp.uzra.verxina
+Version: 1.3
+Architecture: iphoneos-arm64
+Maintainer: uz.ra
+Installed-Size: 1400
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common, openssl
+Filename: ./debs/rootless/归档/Verxina/插件包/jp.uzra.verxina_1.3_iphoneos-arm64.deb
+Size: 243020
+MD5sum: c7ecb6ef530372ed2895d6a89b175f59
+SHA1: dbf8dee0bd74e1d6418b561f4d96779579b9f6f1
+SHA256: 0187174bf7308b70262a585c2e6b3a5b5d467a0237aba922dca5adf041e64404
+Section: Tweaks
+Description: Your dock, but better.
+Author: uz.ra
+Name: Verxina
 
 Package: netskao.documentscrack
 Version: 1.1-2
@@ -517,6 +789,25 @@ Tag: purpose::extension
 Author: bb
 Dev: bb
 Name: 开心消消乐助手
+
+Package: org.thebigboss.libcolorpicker
+Version: 1.6.9
+Architecture: iphoneos-arm64
+Maintainer: Bailey Seymour
+Installed-Size: 392
+Depends: firmware (>= 6.0)
+Replaces: me.nepeta.libcolorpicker, ws.hbang.alderis
+Provides: me.nepeta.libcolorpicker, ws.hbang.alderis
+Filename: ./debs/rootless/归档/Verxina/如需依赖，安装 libcolorpicker/org.thebigboss.libcolorpicker_1.6.9_iphoneos-arm64.deb
+Size: 70930
+MD5sum: e00983f2e7bf87f5e0bc221c23787c5d
+SHA1: 6099739e676227e1a5761bda8e510f8da49ffff8
+SHA256: d906e6eb451e134b7c263d528264d700873dffa0c82744e5e699fe912373ebea
+Section: System
+Description: An awesome library of some sort!!
+Tag: role::developer
+Author: Bailey Seymour
+Name: libcolorpicker
 
 Package: ploosh.debstealer
 Version: 1.0.4
