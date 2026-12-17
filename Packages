@@ -1,0 +1,149 @@
+Package: cn.qingyue.dlgmemorinjected
+Version: 1.2.1
+Section: Tweaks
+Maintainer: 轻悦
+Description: DLGMemor内存修改器 多用于游戏修改
+Depends: mobilesubstrate, preferenceloader, applist
+Architecture: iphoneos-arm
+ModernDepiction: 
+Installed-Size: 1703
+Name: DLGMemor Injected 「内存修改器」
+Author: AnonymousXiOSdeV
+Filename: debs/cn.qingyue.dlgmemorinjected_1.2.1_iphoneos-arm.deb
+Size: 362016
+MD5sum: ac8ff2766f0aadff7743bb90586254ae
+SHA1: 3500bd5835aea5e9605126b4d2490a6e2f8625ed
+SHA256: bec7bd092707ca1a5337efbd8b78c18c8691cad43487d719f8a6f532b208e13f
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Package: com.qingyue.recoverypasswd
+Version: 1.0
+Section: System
+Maintainer: WZteam
+Description: 初始化 Terminal 和 SSH Root账户密码
+Architecture: iphoneos-arm
+Name: RecoveryPW 密码初始化
+Author: Bicycle
+Sponsor: ABCydia
+Filename: debs/com.qingyue.recoverypasswd_1.0_iphoneos-arm.deb
+Size: 988
+MD5sum: cf9b2037d4079ae5a147f6dfa6c72834
+SHA1: afd964654716ad07ff8ac82944838d77d8f1ffc7
+SHA256: 4231440f10ac91c90900fe67984b78b31f415eca20dfc0ad772cd450f0a8f661
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Package: com.qingyue.syspasswdxi
+Version: 1.0-2
+Priority: standard
+Section: System
+Maintainer: WZteam
+Depends: firmware (>= 9.0)
+Description: 系统密码修改 增强越狱后安全性
+Architecture: iphoneos-arm
+Name: SYSPasswdXI 系统密码
+Author: 轻悦
+Sponsor: 轻悦
+Tag: role::enduser
+Filename: debs/com.qingyue.syspasswdxi_1.0-2_iphoneos-arm.deb
+Size: 164648
+MD5sum: 68301f39ba13ee38b1aa5780fe8c8199
+SHA1: fba0f5cc1a59ef5bcf0151c14d5c680d43f02fdf
+SHA256: 5c9a38841a75635af8089ccf78d55bcd9a3cfd2c97f660c74e07fd3db37e24fd
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Package: com.qingyue.wechatjbdbypass
+Name: 微信JBDBypass
+Architecture: iphoneos-arm
+Description: 适配App Store商店7.0.20版微信，已用小号测试7天。加强反越狱检测、小号防封。防封只针对小号越狱环境，对红包功能被禁用没有效果；大号安装则正常使用面容指纹支付功能。
+Maintainer: 糖醋丶炒排骨
+Author: 糖醋丶炒排骨
+Section: 微信
+Depends: mobilesubstrate
+Version: 1.0.1
+Installed-Size: 104
+Filename: debs/com.qingyue.wechatjbdbypass_1.0.1_iphoneos-arm.deb
+Size: 18028
+MD5sum: fd1b9df16ffa8b96421d37f24164bfa5
+SHA1: 346cd2f989b9775b91b5b574b00f72529c3b1a35
+SHA256: 8fd40d16f9fc5cea5d78b8cf7e3db7c5f10843d1b915d626d240c9dc3e95998e
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Package: com.qingyue.wechatnullinfo
+Version: 1.1-1
+Section: 微信
+Maintainer: 轻悦
+Depends: mobilesubstrate
+Architecture: iphoneos-arm
+Installed-Size: 212
+Name: WeChat NullInfo - 清除微信性别
+Author: 7Loopy
+Sponsor: 轻悦
+Filename: debs/com.qingyue.wechatnullinfo_1.1-1_iphoneos-arm.deb
+Size: 59472
+MD5sum: 8b8dab3724dc24471ec42050c5344bbf
+SHA1: 29354db5536dcf9c87808c79e1a65669903d6513
+SHA256: 55d08f1706522db7862ae6d0019526e7a180466334fd7bed945ddf6cdd264ccc
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Author: Randy420 <randy.skinner28@outlook.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: Theos Auto Installer
+Package: com.randy420.tai
+Depends: clang-10, clang, curl, git, coreutils, unzip, coreutils-bin, grep, ldid, rsync, xz, dpkg, lz4, make, perl, odcctools, darwintools, llvm, llvm-10, libllvm10, com.bingner.plutil, com.randy420.tools (>= 2.1), mterminal, com.kabiroberai.swift-toolchain, openssl, com.opa334.ccsupport
+Conflicts: net.howett.theos, com.randy420.encrypt
+Section: Randy420
+Installed-Size: 475
+Version: 5.1.8
+Architecture: iphoneos-arm
+Description: Install theos and setup everything you need with 1 simple command
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=theosautoinstallerDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=theosautoinstallerDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: randy420
+Tag: purpose::console
+Filename: debs/com.randy420.tai_5.1.8_iphoneos-arm.deb
+Size: 39316
+MD5sum: 65a65ea9fdd5dcbf883ac1e4bb3aad97
+SHA1: 33bbdfb89eb919051fb26b8fe56ea33398dc562d
+SHA256: 7a6015fd6114f7e81defcb216f7c5a40bb01e02175300c1656e84a341249bf86
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Author: Randy420 <randy.skinner28@outlook.com>
+Maintainer: BigBoss <bigboss@thebigboss.org>
+Name: 420 Tools
+Package: com.randy420.tools
+Depends: ws.hbang.common, preferenceloader
+Section: Randy420
+Installed-Size: 2215
+Version: 2.1
+Architecture: iphoneos-arm
+Description: Tools for Randy420's tweaks
+Depiction: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=420toolsDp
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=420toolsDp
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: randy420
+Tag: role::developer, purpose::library
+Filename: debs/com.randy420.tools_2.1_iphoneos-arm.deb
+Size: 805892
+MD5sum: 33da7802e863a5d23687a29c7569f884
+SHA1: ef930d475a892e14b9e8b58873a89af2008df5da
+SHA256: f40d1a6ebef29f280bf79b761abc504167fce05a63dec3d84a0c846fcaa2081a
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
+Author: 轻悦
+Maintainer: 轻悦
+Name: WeChatRegionDIY 微信地区自定义
+Package: io.qingyue.wechatregiondiy
+Depends: firmware (>= 5.0), mobilesubstrate
+Section: 微信
+Installed-Size: 132
+Version: 1.0-1
+Architecture: iphoneos-arm
+Description: 按往常一样进入微信修改地区，输入你想要的内容确定保存即可。
+Filename: debs/io.qingyue.wechatregiondiy_1.0-1_iphoneos-arm.deb
+Size: 8090
+MD5sum: 689033233f757c3fc18b58e179b0bfe8
+SHA1: 63c6a3ac28f5bd886774226bbca1731c1c98ad47
+SHA256: 80543850d5081136a02c6fcdf3d97f912dfc0d8cbb94e40af283a12b3c8a8b36
+X-DebPush-File-Date: 2026-12-17T15:05:49Z
+
